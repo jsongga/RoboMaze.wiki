@@ -22,7 +22,7 @@ The following describes the methods available from the mouse object which can be
 * **left(turns)**:  Turns the mouse to the left the specified number of _turns_.  Each turn is 90 degrees.  The _turns_ parameter is optional.  The default value of _turns_ is 1.
 * **home()**: Returns the mouse to its home position.  This is the bottom left cell, (0,15), heading "N".  The top left cell is (0,0).
 
-## Sensor Functions (Use mouse. before these functions)
+## Sensor Functions 
 
 * **isPathLeft()**: Returns _true_ if there is an open path to the left.
 * **isPathRight()**: Returns _true_ if there is an open path to the right
