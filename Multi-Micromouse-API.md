@@ -1,4 +1,4 @@
-The following describes the methods available from the public mouse object which can be used in your driver code. Example usage:
+The following describes the methods available from the mouse object which can be used in your Micromouse code. Example usage:
 
 ```javascript
    // Right Wall Following
